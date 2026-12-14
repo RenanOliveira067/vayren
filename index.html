@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101010" />
+    <meta
+      name="description"
+      content="Explore a linha Vayren. Escolha seu modelo, descubra as cores e configure seu próximo movimento."
+    />
+    <title>Vayren | Liberdade em movimento</title>
+    <link rel="icon" href="assets/emblema.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="atelier.css?v=3.0" />
+    <link rel="preload" as="image" href="assets/serra.webp" />
+    <link rel="preload" as="image" href="assets/abertura.webp" />
+    <script defer src="catalog.js?v=2.2"></script>
+    <script defer src="app.js?v=2.2"></script>
+    <script defer src="experiencias.js?v=2.2"></script>
+    <script defer src="cinema.js?v=3.0"></script>
+    <script defer src="estrada.js?v=3.0"></script>
+  </head>
+  <body>
+    <div id="paint-definitions" aria-hidden="true"></div>
+    <a class="skip" href="#modelos">Ir para os modelos</a>
+    <header>
+      <div class="head-inner">
+        <a class="brand" href="#inicio" aria-label="Vayren, início"
+          ><img src="assets/vayren.svg" alt="Vayren"
+        /></a>
+        <nav id="nav" aria-label="Menu principal">
+          <a href="#modelos">Modelos</a><a href="#test-drive">Test-drive</a
+          ><a href="#troca">Seu usado</a
+          ><a href="#financiamento">Financiamento</a>
+        </nav>
+        <button class="garage-link" data-open="garage">
+          <span class="bookmark" aria-hidden="true"></span>Minha garagem<span
+            id="garage-count"
+          ></span></button
+        ><button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Abrir menu"
+        >
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+    <main id="home-page">
+      <section class="hero" id="inicio">
+        <div class="hero-photo" aria-hidden="true">
+          <img
+            class="backplate"
+            src="assets/serra.webp"
+            alt=""
+            fetchpriority="high"
+          />
+          <img id="pines" src="assets/pinheiros.webp" alt="" hidden />
+          <canvas id="highway" hidden></canvas>
+          <svg
+            class="cinema"
+            viewBox="0 0 1774 887"
+            preserveAspectRatio="xMidYMid meet"
+            focusable="false"
+          >
+            <defs>
+              <clipPath id="car-edge">
+                <path
+                  d="M803 654Q799 611 803 551L813 514 816 492 829 464Q852 433 904 420Q947 410 1014 409L1005 402Q1002 386 1028 373Q1049 365 1053 374L1054 386Q1090 334 1140 299Q1158 286 1184 282L1390 276Q1410 273 1426 274Q1542 271 1612 296Q1631 304 1644 330L1686 411 1703 426Q1708 456 1708 490L1715 539 1712 576 1700 597Q1702 669 1682 690Q1676 701 1645 701Q1602 700 1591 687L1578 642 1425 673Q1420 724 1393 744Q1380 753 1339 751Q1301 748 1289 728L1280 695 983 695Q972 727 952 737Q928 745 880 738Q842 736 821 709L813 679Z"
+                />
+              </clipPath>
+              <clipPath id="paint-glint">
+                <path
+                  d="M829 466Q873 413 1042 411L1386 410 1684 410 1699 430Q1509 440 1380 461L1300 458 1160 483 856 482Z M1429 465Q1540 440 1680 453L1667 481Q1628 482 1611 555L1431 607Z"
+                />
+              </clipPath>
+              <linearGradient id="glint">
+                <stop stop-color="#fff" stop-opacity="0" />
+                <stop offset=".56" stop-color="#fff4d4" stop-opacity=".27" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </linearGradient>
+              <radialGradient id="contact">
+                <stop stop-color="#020305" stop-opacity=".94" />
+                <stop offset=".6" stop-color="#020305" stop-opacity=".68" />
+                <stop offset="1" stop-color="#020305" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <g class="camera-car">
+              <g class="hero-car">
+                <ellipse
+                  cx="1242"
+                  cy="720"
+                  rx="494"
+                  ry="40"
+                  fill="url(#contact)"
+                />
+                <ellipse
+                  cx="1352"
+                  cy="749"
+                  rx="92"
+                  ry="9"
+                  fill="url(#contact)"
+                />
+                <ellipse
+                  cx="1643"
+                  cy="696"
+                  rx="73"
+                  ry="8"
+                  fill="url(#contact)"
+                />
+                <g clip-path="url(#car-edge)">
+                  <image
+                    href="assets/abertura.webp"
+                    width="1774"
+                    height="887"
+                  />
+                  <path
+                    class="lamp-dim"
+                    fill="none"
+                    stroke="#232a30"
+                    stroke-width="6"
+                    d="M824 473l39 11m-45 6 40 11m300-15q72-6 140-19m-132 32q64-3 122-16"
+                  />
+                  <path
+                    class="lamp-light"
+                    fill="none"
+                    stroke="#e6f6ff"
+                    stroke-width="3.3"
+                    d="M824 473l39 11m-45 6 40 11m300-15q72-6 140-19m-132 32q64-3 122-16"
+                  />
+                  <g clip-path="url(#paint-glint)">
+                    <path
+                      class="glint"
+                      d="M390 300h115L345 750H230Z"
+                      fill="url(#glint)"
+                    />
+                  </g>
+                </g>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="hero-series"><span></span> V8 Touring</p>
+          <div class="hero-title">
+            <h1><span>Liberdade</span> <span>em movimento.</span></h1>
+            <span class="rule"></span>
+            <p>
+              Sete lugares e tração integral para levar você mais longe. Conheça
+              o V8 Touring.
+            </p>
+            <a href="#modelos" class="button">Explorar modelos</a>
+          </div>
+        </div>
+        <div class="hero-caption">
+          <a href="#modelos" aria-label="Descer até o showroom"
+            ><i></i> Descubra a linha</a
+          ><span></span>
+          <button
+            id="road-toggle"
+            type="button"
+            aria-label="Pausar animação"
+            hidden
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 20 20"
+              aria-hidden="true"
+              fill="currentColor"
+            >
+              <path class="pause-glyph" d="M5 3h3.5v14H5zM12 3h3.5v14H12z" />
+              <path class="play-glyph" d="M5 2.5v15L17 10z" />
+            </svg>
+          </button>
+          <a href="#modelo/v8">Conhecer o V8 Touring</a>
+        </div>
+      </section>
+      <section id="modelos" class="lineup">
+        <div class="wrap">
+          <div class="section-heading">
+            <h2>Linha de modelos</h2>
+            <button class="text-link" data-open="compare">
+              Comparar modelos
+            </button>
+          </div>
+          <div
+            class="model-tabs"
+            role="group"
+            aria-label="Selecionar modelo"
+          ></div>
+        </div>
+      </section>
+      <section
+        class="showroom"
+        id="vitrine"
+        aria-label="Configuração do veículo"
+      >
+        <div class="show-inner wrap">
+          <div class="product-copy">
+            <p class="eyebrow">
+              <b></b><span id="category">SUV esportivo</span>
+            </p>
+            <h2 id="model-name">Vayren V7 GT</h2>
+            <p id="model-blurb"></p>
+          </div>
+          <div class="vehicle" id="vehicle-stage">
+            <img
+              id="vehicle"
+              src="assets/v7.webp"
+              alt="Vayren V7 GT vermelho"
+            />
+          </div>
+          <div class="view-bar">
+            <div class="segmented" id="view-tabs">
+              <button type="button" data-view="exterior" aria-pressed="true">
+                Exterior</button
+              ><button type="button" data-view="interior" aria-pressed="false">
+                Interior
+              </button>
+            </div>
+            <button class="text-link" data-open="gallery">
+              Ampliar imagem
+            </button>
+          </div>
+          <p id="cabin-note" class="cabin-note" hidden>
+            A foto mostra a cabine de série. Veja a amostra do acabamento
+            escolhido no resumo.
+          </p>
+          <div class="show-controls">
+            <div class="palette">
+              <div class="paint-label">
+                Cor da carroceria <strong id="paint-name"></strong>
+              </div>
+              <div id="colors" role="group" aria-label="Selecionar cor"></div>
+            </div>
+            <div class="finish-controls">
+              <label
+                >Rodas<select id="wheel-choice">
+                  <option>Prata usinada</option>
+                  <option>Grafite acetinado</option>
+                </select></label
+              ><label
+                >Acabamento interno<select id="trim-choice"></select
+              ></label>
+            </div>
+            <p id="config-summary" aria-live="polite"></p>
+            <div class="actions">
+              <button class="button" id="save">Salvar na garagem</button
+              ><button class="button outline" data-open="details">
+                Ver detalhes
+              </button>
+            </div>
+          </div>
+          <div id="specs" class="specs"></div>
+          <div class="show-extras">
+            <button class="text-link" data-open="favorite">
+              Favoritar modelo</button
+            ><button class="text-link" data-open="compare">
+              Comparar veículos
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="test-drive" class="drive">
+        <div class="wrap drive-wrap">
+          <div class="drive-copy">
+            <p class="eyebrow"><b></b>Test-drive</p>
+            <h2>Como é o seu Vayren<br />em movimento?</h2>
+            <p>
+              Escolha o modelo, trace o seu percurso e prepare o que você quer
+              experimentar ao volante.
+            </p>
+            <button class="button" data-open="drive">
+              Planejar test-drive
+            </button>
+          </div>
+          <div class="benefits">
+            <span><i data-icon="wheel"></i>Escolha seu modelo</span
+            ><span><i data-icon="map"></i>Defina o percurso</span
+            ><span><i data-icon="calendar"></i>Salve a data</span>
+          </div>
+        </div>
+      </section>
+      <section id="troca" class="trade">
+        <div class="wrap">
+          <div class="trade-copy">
+            <p class="eyebrow"><b></b>Seu usado na troca</p>
+            <h2>Seu carro é parte<br />do próximo.</h2>
+            <p>
+              Prepare os dados do seu veículo para uma futura avaliação de
+              troca.
+            </p>
+            <ol>
+              <li>
+                <strong>Identifique seu veículo</strong
+                ><small>Informe o modelo e o ano.</small>
+              </li>
+              <li>
+                <strong>Registre a quilometragem</strong
+                ><small>Tenha os dados atuais em mãos.</small>
+              </li>
+              <li>
+                <strong>Escolha seu próximo Vayren</strong
+                ><small>Guarde a ficha na sua garagem.</small>
+              </li>
+            </ol>
+            <button class="button" data-open="trade">
+              Preparar minha troca
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="finance" id="financiamento">
+        <div class="wrap finance-inner">
+          <div>
+            <p class="eyebrow"><b></b>Financiamento</p>
+            <h2>Seu novo Vayren,<br />no seu ritmo.</h2>
+          </div>
+          <div>
+            <p>
+              Explore como a entrada e o prazo alteram o valor das parcelas na
+              sua simulação.
+            </p>
+            <button class="button outline" data-open="finance">
+              Simular parcelas
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <main id="model-page" hidden tabindex="-1"></main>
+    <footer>
+      <div class="wrap footer-grid">
+        <div>
+          <a href="#inicio" aria-label="Vayren, início"
+            ><img src="assets/vayren.svg" alt="Vayren"
+          /></a>
+          <p>
+            Estudo de design automotivo e desenvolvimento web de
+            <strong>Renan Dias</strong>.
+          </p>
+        </div>
+        <div>
+          <h3>Explore</h3>
+          <a href="#modelos">Modelos</a><a href="#vitrine">Configurador</a
+          ><button data-open="compare">Comparador</button
+          ><button data-open="garage">Minha garagem</button>
+        </div>
+        <div>
+          <h3>Experiências</h3>
+          <a href="#test-drive">Test-drive</a
+          ><a href="#troca">Seu usado na troca</a
+          ><a href="#financiamento">Financiamento</a
+          ><button data-open="about">Sobre a Vayren</button>
+        </div>
+      </div>
+      <div class="wrap footer-base">
+        <span>VAYREN · Projeto conceitual de portfólio</span
+        ><a href="#inicio">Voltar ao início</a>
+      </div>
+    </footer>
+    <dialog id="panel" aria-labelledby="panel-title">
+      <button class="close" aria-label="Fechar janela">×</button>
+      <div id="panel-body"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
